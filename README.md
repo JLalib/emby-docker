@@ -108,7 +108,7 @@ Puedes ajustar los siguientes parámetros en el archivo `docker-compose.yml`:
    - Configura idioma y preferencias de metadatos
    - Opcional: configura la descarga de portadas y información
 
-## � Caso
+## 💡 Caso
 
 Si Acceso externedominio fuera de tu red doméstica, usar HTTPS es fundamental por seguridad y privacidad. Nunca expongas la interfaz de administración directamente a Internet.
  
