@@ -1,0 +1,18 @@
+services:
+  emby:
+    image: lscr.io/linuxserver/emby:latest
+    container_name: emby
+    restart: unless-stopped
+    network_mode: bridge
+    environment:
+      - PUID=1000
+      - PGID=1000
+      - TZ=Europe/Madrid
+    volumes:
+      - ./config:/config
+      - ./movies:/data/movies
+      - ./tv:/data/tv
+      - ./music:/data/music
+    ports:
+      - "8096:8096" # Acceso HTTP
+      - "8920:8920" # Acceso HTTPS (opcional)
